@@ -72,7 +72,7 @@ info:
     '
   contact:
     name: Pathfndr partner support
-    email: success@pathfndr.io
+    email: sales@pathfndr.io
 servers:
 - url: https://transfers-sandbox.pathfndr.io
   description: Sandbox (test keys tp_test_..., test bookings)
