@@ -1,0 +1,255 @@
+{
+  "_example": "Illustrative, based on a real test-environment response; identifiers and personal data replaced.",
+  "status": "ok",
+  "booking_details": {
+    "details_version": "4",
+    "booking": {
+      "tp_booking_ref": "ORDER-10001",
+      "provider": "provider_b",
+      "supplier_booking_id": "60000001",
+      "supplier_confirmation_number": "60000001",
+      "status": "cancelled",
+      "status_source": "supplier",
+      "supplier_status": "cancelled",
+      "booked_at": "2026-10-23T06:37:19+00:00"
+    },
+    "trip": {
+      "transfer_type": "hourly",
+      "direction": "outbound",
+      "pickup": {
+        "type": "address",
+        "iata": null,
+        "name": "Berlin Hbf",
+        "terminal": null,
+        "address": "Berlin Hauptbahnhof, Europaplatz 1, 10557 Berlin",
+        "lat": 52.5251,
+        "lng": 13.3694
+      },
+      "dropoff": {
+        "type": "address",
+        "iata": null,
+        "name": "Berlin Hbf",
+        "terminal": null,
+        "address": "Berlin Hauptbahnhof, Europaplatz 1, 10557 Berlin",
+        "lat": 52.5251,
+        "lng": 13.3694
+      },
+      "pickup_datetime": "2027-11-25T10:00:00+01:00",
+      "timezone": null,
+      "flight": {
+        "airline": null,
+        "number": null,
+        "terminal": null,
+        "datetime": null
+      },
+      "return_datetime": null,
+      "hours": 4,
+      "locations_source": "supplier",
+      "route_matches_booking": true
+    },
+    "passengers": {
+      "lead": {
+        "name": "Jane Doe",
+        "email": "jane.doe@example.com",
+        "phone": "+442079460000"
+      },
+      "adults": 2,
+      "children": 0,
+      "infants": 0,
+      "total": 2
+    },
+    "vehicle": {
+      "category": "economy",
+      "model": "Toyota Prius",
+      "or_similar": true,
+      "max_passengers": 3,
+      "max_bags": 3,
+      "count": null,
+      "image_url": "https://images.example.com/vehicles/economy.png"
+    },
+    "service": {
+      "type": null,
+      "duration_minutes": 240,
+      "meet_and_greet": false,
+      "free_waiting_minutes": 15,
+      "meeting_point": "Berlin Hauptbahnhof, Europaplatz 1, 10557 Berlin",
+      "pickup_instructions": "The driver will wait for you in front of the building that you have indicated as your pick-up point. In case you cannot find your driver, please contact him directly using the mobile number sent to you via SMS or use our Self Service Centre:\n\nhttps://provider.example.com/self-service/",
+      "child_seats": null,
+      "booster_seats": null,
+      "baby_seats": null,
+      "add_ons": [],
+      "pin_to_start_ride": null,
+      "package": {
+        "hours_included": 4.0,
+        "km_included": 100.0,
+        "days": null,
+        "code": null,
+        "label": null
+      },
+      "extra_charges": {
+        "extra_km_rate": null,
+        "extra_hour_rate": null,
+        "night_charge": null,
+        "driver_allowance": null
+      },
+      "driver": {
+        "name": null,
+        "phone": null,
+        "photo_url": null,
+        "vehicle_plate": null
+      },
+      "supplier_contact": {
+        "name": "Example Transfers Ltd",
+        "phone": "+442079460001",
+        "email": "support@example.com",
+        "support_phone": "+442079460002"
+      }
+    },
+    "price": {
+      "total": 400.0,
+      "currency": "EUR",
+      "paid": null,
+      "vehicle": null,
+      "add_ons_total": null
+    },
+    "cancellation": {
+      "free_cancellation_until": "2027-11-25T07:00:00+01:00",
+      "free_cancellation_hours": 3.0,
+      "policy_text": null,
+      "rules": [],
+      "cancelled": true,
+      "cancelled_at": "2026-10-23T06:37:22+00:00",
+      "refund_amount": 400.0,
+      "refund_currency": "EUR",
+      "refund_source": "policy_estimate",
+      "cancelled_at_source": "tp_cancel"
+    },
+    "supplier_voucher_url": null
+  },
+  "voucher_data": {
+    "details_version": "4",
+    "booking": {
+      "tp_booking_ref": "ORDER-10001",
+      "provider": "provider_b",
+      "supplier_booking_id": "60000001",
+      "supplier_confirmation_number": "60000001",
+      "status": "cancelled",
+      "status_source": "supplier",
+      "supplier_status": "cancelled",
+      "booked_at": "2026-10-23T06:37:19+00:00"
+    },
+    "trip": {
+      "transfer_type": "hourly",
+      "direction": "outbound",
+      "pickup": {
+        "type": "address",
+        "iata": null,
+        "name": "Berlin Hbf",
+        "terminal": null,
+        "address": "Berlin Hauptbahnhof, Europaplatz 1, 10557 Berlin",
+        "lat": 52.5251,
+        "lng": 13.3694
+      },
+      "dropoff": {
+        "type": "address",
+        "iata": null,
+        "name": "Berlin Hbf",
+        "terminal": null,
+        "address": "Berlin Hauptbahnhof, Europaplatz 1, 10557 Berlin",
+        "lat": 52.5251,
+        "lng": 13.3694
+      },
+      "pickup_datetime": "2027-11-25T10:00:00+01:00",
+      "timezone": null,
+      "flight": {
+        "airline": null,
+        "number": null,
+        "terminal": null,
+        "datetime": null
+      },
+      "return_datetime": null,
+      "hours": 4,
+      "locations_source": "supplier",
+      "route_matches_booking": true
+    },
+    "passengers": {
+      "lead": {
+        "name": "Jane Doe",
+        "email": "jane.doe@example.com",
+        "phone": "+442079460000"
+      },
+      "adults": 2,
+      "children": 0,
+      "infants": 0,
+      "total": 2
+    },
+    "vehicle": {
+      "category": "economy",
+      "model": "Toyota Prius",
+      "or_similar": true,
+      "max_passengers": 3,
+      "max_bags": 3,
+      "count": null,
+      "image_url": "https://images.example.com/vehicles/economy.png"
+    },
+    "service": {
+      "type": null,
+      "duration_minutes": 240,
+      "meet_and_greet": false,
+      "free_waiting_minutes": 15,
+      "meeting_point": "Berlin Hauptbahnhof, Europaplatz 1, 10557 Berlin",
+      "pickup_instructions": "The driver will wait for you in front of the building that you have indicated as your pick-up point. In case you cannot find your driver, please contact him directly using the mobile number sent to you via SMS or use our Self Service Centre:\n\nhttps://provider.example.com/self-service/",
+      "child_seats": null,
+      "booster_seats": null,
+      "baby_seats": null,
+      "add_ons": [],
+      "pin_to_start_ride": null,
+      "package": {
+        "hours_included": 4.0,
+        "km_included": 100.0,
+        "days": null,
+        "code": null,
+        "label": null
+      },
+      "extra_charges": {
+        "extra_km_rate": null,
+        "extra_hour_rate": null,
+        "night_charge": null,
+        "driver_allowance": null
+      },
+      "driver": {
+        "name": null,
+        "phone": null,
+        "photo_url": null,
+        "vehicle_plate": null
+      },
+      "supplier_contact": {
+        "name": "Example Transfers Ltd",
+        "phone": "+442079460001",
+        "email": "support@example.com",
+        "support_phone": "+442079460002"
+      }
+    },
+    "price": {
+      "total": 400.0,
+      "currency": "EUR",
+      "paid": null,
+      "vehicle": null,
+      "add_ons_total": null
+    },
+    "cancellation": {
+      "free_cancellation_until": "2027-11-25T07:00:00+01:00",
+      "free_cancellation_hours": 3.0,
+      "policy_text": null,
+      "rules": [],
+      "cancelled": true,
+      "cancelled_at": "2026-10-23T06:37:22+00:00",
+      "refund_amount": 400.0,
+      "refund_currency": "EUR",
+      "refund_source": "policy_estimate",
+      "cancelled_at_source": "tp_cancel"
+    },
+    "supplier_voucher_url": null
+  },
+  "error": null
+}

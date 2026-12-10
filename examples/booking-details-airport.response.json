@@ -1,0 +1,265 @@
+{
+  "_example": "Illustrative, based on a real test-environment response; identifiers and personal data replaced.",
+  "status": "ok",
+  "booking_details": {
+    "details_version": "4",
+    "booking": {
+      "tp_booking_ref": "ORDER-10001",
+      "provider": "provider_a",
+      "supplier_booking_id": "01aa00bb11cc22dd33ee44ff55667781",
+      "supplier_confirmation_number": "PRV0000001",
+      "status": "confirmed",
+      "status_source": "supplier",
+      "supplier_status": "confirmed",
+      "booked_at": "2026-10-23T06:33:43+00:00"
+    },
+    "trip": {
+      "transfer_type": "airport",
+      "direction": "arrival",
+      "pickup": {
+        "type": "airport",
+        "iata": "BOM",
+        "name": "Bombay Mumbai Chhatrapati Shivaji International Airport",
+        "terminal": null,
+        "address": "Bombay Mumbai Chhatrapati Shivaji International Airport",
+        "lat": 19.088699,
+        "lng": 72.867897
+      },
+      "dropoff": {
+        "type": "address",
+        "iata": null,
+        "name": "The Taj Mahal Palace",
+        "terminal": null,
+        "address": "Apollo Bunder, Colaba, Mumbai 400001",
+        "lat": 18.9217,
+        "lng": 72.8332
+      },
+      "pickup_datetime": "2027-11-26T10:30:00+05:30",
+      "timezone": "Asia/Calcutta",
+      "flight": {
+        "airline": "AI",
+        "number": "AI101",
+        "terminal": null,
+        "datetime": "2027-11-26T09:30:00+05:30"
+      },
+      "return_datetime": null,
+      "hours": null,
+      "locations_source": "supplier",
+      "route_matches_booking": true
+    },
+    "passengers": {
+      "lead": {
+        "name": "Jane Doe",
+        "email": "jane.doe@example.com",
+        "phone": "+442079460000"
+      },
+      "adults": 2,
+      "children": 0,
+      "infants": 0,
+      "total": 2
+    },
+    "vehicle": {
+      "category": "Sedan",
+      "model": "Toyota Corolla",
+      "or_similar": true,
+      "max_passengers": 3,
+      "max_bags": 3,
+      "count": 1,
+      "image_url": "https://images.example.com/vehicles/sedan.png"
+    },
+    "service": {
+      "type": null,
+      "duration_minutes": 45,
+      "meet_and_greet": false,
+      "free_waiting_minutes": 33,
+      "meeting_point": "Bombay Mumbai Chhatrapati Shivaji International Airport",
+      "pickup_instructions": "For Customers Who Paid for \"Meet&Greet\" Service:\nIf you have paid for the Meet&Greet service, your driver will be waiting for you at the arrival hall holding a sign with your name.\n\nFor Customers Who Did Not Pay for \"Meet&Greet\" Service:\nIf you havent paid for the Meet&Greet service, your driver will contact you via text message to confirm the meeting point. Please ensure your phone is switched on and accessible.\n\nIn Case of Difficulty Finding Your Driver:\nIf you cannot locate your driver, please contact the 24/7 hotline immediately:\n\n\\\\*Airport have the WIFI, PLEASE CONNECT IT.",
+      "child_seats": null,
+      "booster_seats": null,
+      "baby_seats": null,
+      "add_ons": [],
+      "pin_to_start_ride": null,
+      "package": {
+        "hours_included": null,
+        "km_included": null,
+        "days": null,
+        "code": null,
+        "label": null
+      },
+      "extra_charges": {
+        "extra_km_rate": null,
+        "extra_hour_rate": null,
+        "night_charge": null,
+        "driver_allowance": null
+      },
+      "driver": {
+        "name": null,
+        "phone": null,
+        "photo_url": null,
+        "vehicle_plate": null
+      },
+      "supplier_contact": {
+        "name": "Example Transfers Ltd",
+        "phone": "+442079460001",
+        "email": "support@example.com",
+        "support_phone": "+442079460002"
+      }
+    },
+    "price": {
+      "total": 2509.96,
+      "currency": "INR",
+      "paid": 2509.96,
+      "vehicle": null,
+      "add_ons_total": null
+    },
+    "cancellation": {
+      "free_cancellation_until": "2027-11-25T10:30:00+05:30",
+      "free_cancellation_hours": 24.0,
+      "policy_text": "100% refund if cancelled at least 24h before pickup",
+      "rules": [
+        {
+          "hours_before_pickup": 24.0,
+          "refund_percent": 100.0
+        }
+      ],
+      "cancelled": false,
+      "cancelled_at": null,
+      "refund_amount": null,
+      "refund_currency": null,
+      "refund_source": null,
+      "cancelled_at_source": null
+    },
+    "supplier_voucher_url": null
+  },
+  "voucher_data": {
+    "details_version": "4",
+    "booking": {
+      "tp_booking_ref": "ORDER-10001",
+      "provider": "provider_a",
+      "supplier_booking_id": "01aa00bb11cc22dd33ee44ff55667781",
+      "supplier_confirmation_number": "PRV0000001",
+      "status": "confirmed",
+      "status_source": "supplier",
+      "supplier_status": "confirmed",
+      "booked_at": "2026-10-23T06:33:43+00:00"
+    },
+    "trip": {
+      "transfer_type": "airport",
+      "direction": "arrival",
+      "pickup": {
+        "type": "airport",
+        "iata": "BOM",
+        "name": "Bombay Mumbai Chhatrapati Shivaji International Airport",
+        "terminal": null,
+        "address": "Bombay Mumbai Chhatrapati Shivaji International Airport",
+        "lat": 19.088699,
+        "lng": 72.867897
+      },
+      "dropoff": {
+        "type": "address",
+        "iata": null,
+        "name": "The Taj Mahal Palace",
+        "terminal": null,
+        "address": "Apollo Bunder, Colaba, Mumbai 400001",
+        "lat": 18.9217,
+        "lng": 72.8332
+      },
+      "pickup_datetime": "2027-11-26T10:30:00+05:30",
+      "timezone": "Asia/Calcutta",
+      "flight": {
+        "airline": "AI",
+        "number": "AI101",
+        "terminal": null,
+        "datetime": "2027-11-26T09:30:00+05:30"
+      },
+      "return_datetime": null,
+      "hours": null,
+      "locations_source": "supplier",
+      "route_matches_booking": true
+    },
+    "passengers": {
+      "lead": {
+        "name": "Jane Doe",
+        "email": "jane.doe@example.com",
+        "phone": "+442079460000"
+      },
+      "adults": 2,
+      "children": 0,
+      "infants": 0,
+      "total": 2
+    },
+    "vehicle": {
+      "category": "Sedan",
+      "model": "Toyota Corolla",
+      "or_similar": true,
+      "max_passengers": 3,
+      "max_bags": 3,
+      "count": 1,
+      "image_url": "https://images.example.com/vehicles/sedan.png"
+    },
+    "service": {
+      "type": null,
+      "duration_minutes": 45,
+      "meet_and_greet": false,
+      "free_waiting_minutes": 33,
+      "meeting_point": "Bombay Mumbai Chhatrapati Shivaji International Airport",
+      "pickup_instructions": "For Customers Who Paid for \"Meet&Greet\" Service:\nIf you have paid for the Meet&Greet service, your driver will be waiting for you at the arrival hall holding a sign with your name.\n\nFor Customers Who Did Not Pay for \"Meet&Greet\" Service:\nIf you havent paid for the Meet&Greet service, your driver will contact you via text message to confirm the meeting point. Please ensure your phone is switched on and accessible.\n\nIn Case of Difficulty Finding Your Driver:\nIf you cannot locate your driver, please contact the 24/7 hotline immediately:\n\n\\\\*Airport have the WIFI, PLEASE CONNECT IT.",
+      "child_seats": null,
+      "booster_seats": null,
+      "baby_seats": null,
+      "add_ons": [],
+      "pin_to_start_ride": null,
+      "package": {
+        "hours_included": null,
+        "km_included": null,
+        "days": null,
+        "code": null,
+        "label": null
+      },
+      "extra_charges": {
+        "extra_km_rate": null,
+        "extra_hour_rate": null,
+        "night_charge": null,
+        "driver_allowance": null
+      },
+      "driver": {
+        "name": null,
+        "phone": null,
+        "photo_url": null,
+        "vehicle_plate": null
+      },
+      "supplier_contact": {
+        "name": "Example Transfers Ltd",
+        "phone": "+442079460001",
+        "email": "support@example.com",
+        "support_phone": "+442079460002"
+      }
+    },
+    "price": {
+      "total": 2509.96,
+      "currency": "INR",
+      "paid": 2509.96,
+      "vehicle": null,
+      "add_ons_total": null
+    },
+    "cancellation": {
+      "free_cancellation_until": "2027-11-25T10:30:00+05:30",
+      "free_cancellation_hours": 24.0,
+      "policy_text": "100% refund if cancelled at least 24h before pickup",
+      "rules": [
+        {
+          "hours_before_pickup": 24.0,
+          "refund_percent": 100.0
+        }
+      ],
+      "cancelled": false,
+      "cancelled_at": null,
+      "refund_amount": null,
+      "refund_currency": null,
+      "refund_source": null,
+      "cancelled_at_source": null
+    },
+    "supplier_voucher_url": null
+  },
+  "error": null
+}

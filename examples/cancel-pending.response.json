@@ -1,0 +1,12 @@
+{
+  "_example": "Illustrative, based on a real test-environment response; identifiers and personal data replaced.",
+  "status": "cancellation_pending",
+  "cancelled": false,
+  "refund_amount": 17.12,
+  "currency": "USD",
+  "refund_source": "policy_estimate",
+  "refund_estimated": true,
+  "cancelled_at": null,
+  "cancelled_at_source": null,
+  "error": null
+}

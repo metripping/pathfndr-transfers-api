@@ -1,0 +1,13 @@
+{
+  "provider_context": {
+    "provider": "provider_a"
+  },
+  "supplier_reference": {
+    "booking_id": "01aa00bb11cc22dd33ee44ff55667781",
+    "confirmation_number": "PRV0000001",
+    "provider": "provider_a",
+    "booking_status": "completed",
+    "booking_token": "bt1.gAAAAAB...opaque-booking-token...(about 1-2 kB; trimmed in this example)"
+  },
+  "reason": "Customer changed travel plans"
+}

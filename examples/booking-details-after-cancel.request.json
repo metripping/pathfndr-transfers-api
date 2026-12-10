@@ -1,0 +1,15 @@
+{
+  "provider_context": {
+    "provider": "provider_b"
+  },
+  "supplier_reference": {
+    "booking_id": "58394800",
+    "confirmation_number": "58394800",
+    "provider": "provider_b",
+    "booking_status": "completed",
+    "booking_token": "bt1.gAAAAAB...opaque-booking-token...(about 1-2 kB; trimmed in this example)"
+  },
+  "cancel_response": {
+    "...": "the cancel response you stored, unchanged"
+  }
+}

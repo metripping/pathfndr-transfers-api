@@ -1,0 +1,208 @@
+{
+  "_example": "Illustrative, based on real test-environment responses. offers[] trimmed to one offer per provider and leg (the real response had 22); offer_token trimmed. All prices are in the requested currency (INR); converted amounts are illustrative.",
+  "request_id": "3d1f5d4d-3ca1-526c-8960-cb70c96434b8",
+  "transfer_type": "point_to_point",
+  "offers": [
+    {
+      "provider": "provider_d",
+      "transfer_type": "point_to_point",
+      "direction": "outbound",
+      "offer_id": "38b24db1cfc7558b",
+      "rate_key": "3",
+      "offer_token": "ot1.gAAAAAB...opaque-offer-token...(about 1 kB; trimmed in this example)",
+      "price": {
+        "total": 2266.0,
+        "currency": "INR",
+        "taxes_included": true
+      },
+      "vehicle": {
+        "category": "AC Economy",
+        "model": "Wagon R or Equivalent",
+        "image_url": "https://images.example.com/vehicles/ac-economy.png",
+        "max_passengers": 4,
+        "max_bags": 1
+      },
+      "duration_minutes": null,
+      "distance_meters": null,
+      "cancellation_summary": "Free cancellation until 6h before pickup; later: INR 500 or 20% of the booking amount, whichever is less",
+      "flight_info_required": false,
+      "leg": "outbound",
+      "pickup_datetime": "2027-11-27T09:00",
+      "pricing_model": "outstation_package",
+      "package": {
+        "hours_included": null,
+        "km_included": null,
+        "days": null,
+        "code": "oneWay",
+        "label": "Outstation (150 km)"
+      },
+      "extra_charges": {
+        "extra_km_rate": {
+          "amount": 18.0,
+          "currency": "INR"
+        },
+        "extra_hour_rate": null,
+        "night_charge": null,
+        "driver_allowance": null
+      },
+      "inclusions": {
+        "tolls": true,
+        "state_tax": true,
+        "parking": false,
+        "driver_allowance": true,
+        "gratuity": false,
+        "included": [
+          "Fuel Charges",
+          "Driver Allowance",
+          "Toll / State tax",
+          "GST (5%)"
+        ],
+        "excluded": [
+          "Pay INR 18/km after 150 km",
+          "Multiple pickups/drops",
+          "Airport Entry/Parking"
+        ]
+      },
+      "cancellation": {
+        "free_until": null,
+        "free_cancellation_hours": 6.0,
+        "rules": [],
+        "policy_text": "Free cancellation until 6h before pickup; later: INR 500 or 20% of the booking amount, whichever is less"
+      },
+      "included_waiting_minutes": null
+    },
+    {
+      "provider": "provider_a",
+      "transfer_type": "point_to_point",
+      "direction": "outbound",
+      "offer_id": "68453f24193fab43",
+      "rate_key": "3f3526b8a0171ac988390429eb820d27",
+      "offer_token": "ot1.gAAAAAB...opaque-offer-token...(about 1 kB; trimmed in this example)",
+      "price": {
+        "total": 3962.65,
+        "currency": "INR",
+        "taxes_included": true
+      },
+      "vehicle": {
+        "category": "Bus",
+        "model": null,
+        "image_url": "https://images.example.com/vehicles/bus.png",
+        "max_passengers": 15,
+        "max_bags": 1
+      },
+      "duration_minutes": 195,
+      "distance_meters": null,
+      "cancellation_summary": "100% refund if cancelled at least 4h before pickup",
+      "flight_info_required": false,
+      "leg": "outbound",
+      "pickup_datetime": "2027-11-27T09:00",
+      "pricing_model": "fixed_route",
+      "package": null,
+      "extra_charges": null,
+      "inclusions": null,
+      "cancellation": {
+        "free_until": null,
+        "free_cancellation_hours": 4.0,
+        "rules": [
+          {
+            "hours_before_pickup": 4.0,
+            "refund_percent": 100.0
+          }
+        ],
+        "policy_text": "100% refund if cancelled at least 4h before pickup"
+      },
+      "included_waiting_minutes": 30
+    },
+    {
+      "provider": "provider_b",
+      "transfer_type": "point_to_point",
+      "direction": "outbound",
+      "offer_id": "31474d69768dac75",
+      "rate_key": "1902",
+      "offer_token": "ot1.gAAAAAB...opaque-offer-token...(about 1 kB; trimmed in this example)",
+      "price": {
+        "total": 51795.83,
+        "currency": "INR",
+        "taxes_included": true
+      },
+      "vehicle": {
+        "category": "economy",
+        "model": "Toyota Prius",
+        "image_url": "https://images.example.com/vehicles/economy.png",
+        "max_passengers": 4,
+        "max_bags": 3
+      },
+      "duration_minutes": null,
+      "distance_meters": null,
+      "cancellation_summary": null,
+      "flight_info_required": false,
+      "leg": "outbound",
+      "pickup_datetime": "2027-11-27T09:00",
+      "pricing_model": "fixed_route",
+      "package": null,
+      "extra_charges": null,
+      "inclusions": {
+        "tolls": true,
+        "state_tax": null,
+        "parking": null,
+        "driver_allowance": null,
+        "gratuity": true,
+        "included": [],
+        "excluded": []
+      },
+      "cancellation": {
+        "free_until": null,
+        "free_cancellation_hours": 3.0,
+        "rules": [],
+        "policy_text": null
+      },
+      "included_waiting_minutes": 15
+    }
+  ],
+  "errors": [
+    {
+      "provider": "provider_c",
+      "code": "provider_error",
+      "message": "Provider search failed",
+      "raw": {
+        "leg": "outbound"
+      }
+    }
+  ],
+  "meta": {
+    "providers": [
+      "provider_a",
+      "provider_b",
+      "provider_c",
+      "provider_d"
+    ],
+    "legs": [
+      "outbound"
+    ],
+    "searches": [
+      {
+        "provider": "provider_a",
+        "leg": "outbound"
+      },
+      {
+        "provider": "provider_b",
+        "leg": "outbound"
+      },
+      {
+        "provider": "provider_c",
+        "leg": "outbound"
+      },
+      {
+        "provider": "provider_d",
+        "leg": "outbound"
+      }
+    ],
+    "skipped_providers": {},
+    "offer_count": 22,
+    "sort": "price_asc",
+    "currencies": [
+      "INR"
+    ],
+    "trip_type": "one_way"
+  }
+}

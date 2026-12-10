@@ -1,0 +1,22 @@
+{
+  "provider_context": {
+    "provider": "provider_b",
+    "rate_key": "8306",
+    "offer_token": "ot1.gAAAAAB...fresh-offer-token-from-recheck...(trimmed in this example)"
+  },
+  "travellers": [
+    {
+      "first_name": "Jane",
+      "last_name": "Doe",
+      "is_lead": true,
+      "email": "jane.doe@example.com",
+      "phone": "+442079460000",
+      "phone_country_code": "GB"
+    },
+    {
+      "first_name": "John",
+      "last_name": "Doe"
+    }
+  ],
+  "internal_reference": "ORDER-10002-OUT"
+}

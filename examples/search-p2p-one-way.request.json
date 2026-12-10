@@ -1,0 +1,23 @@
+{
+  "transfer_type": "point_to_point",
+  "pickup": {
+    "lat": 18.9217,
+    "lng": 72.8332,
+    "name": "The Taj Mahal Palace",
+    "address": "Apollo Bunder, Colaba, Mumbai 400001",
+    "city": "Mumbai",
+    "country_code": "IN"
+  },
+  "dropoff": {
+    "lat": 18.5308,
+    "lng": 73.8475,
+    "name": "Shivajinagar",
+    "address": "Shivajinagar, Pune, Maharashtra 411005",
+    "city": "Pune",
+    "country_code": "IN"
+  },
+  "pickup_date": "2027-11-27",
+  "pickup_time": "09:00",
+  "adults": 2,
+  "currency": "INR"
+}
