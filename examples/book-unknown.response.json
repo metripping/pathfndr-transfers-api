@@ -1,0 +1,15 @@
+{
+  "_example": "Illustrative: book outcome not confirmed by the provider in time (status unknown). Re-send the identical request later.",
+  "status": "unknown",
+  "supplier_booking_id": null,
+  "supplier_booking_ref": null,
+  "supplier_reference": {},
+  "total_price": null,
+  "currency": null,
+  "booking_details": {},
+  "error": {
+    "code": "book_outcome_unknown",
+    "message": "The booking outcome could not be confirmed with the provider. Do not book again: retry the same request (same internal_reference) later, or contact support with the request_id",
+    "provider": "provider_a"
+  }
+}

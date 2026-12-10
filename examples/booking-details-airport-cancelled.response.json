@@ -1,0 +1,255 @@
+{
+  "_example": "Illustrative, based on a real test-environment response; identifiers and personal data replaced.",
+  "status": "ok",
+  "booking_details": {
+    "details_version": "4",
+    "booking": {
+      "tp_booking_ref": "ORDER-10001",
+      "provider": "provider_c",
+      "supplier_booking_id": "INT-0000002",
+      "supplier_confirmation_number": "INT-0000002",
+      "status": "cancelled",
+      "status_source": "supplier",
+      "supplier_status": "process_canceled",
+      "booked_at": "2026-10-23T06:34:03+00:00"
+    },
+    "trip": {
+      "transfer_type": "airport",
+      "direction": "arrival",
+      "pickup": {
+        "type": "airport",
+        "iata": "BOM",
+        "name": "Chhatrapati Shivaji Maharaj International Airport",
+        "terminal": null,
+        "address": null,
+        "lat": null,
+        "lng": null
+      },
+      "dropoff": {
+        "type": "address",
+        "iata": null,
+        "name": "The Taj Mahal Palace",
+        "terminal": null,
+        "address": "Apollo Bunder, Colaba, Mumbai 400001",
+        "lat": 18.9217,
+        "lng": 72.8332
+      },
+      "pickup_datetime": "2027-11-26T10:30:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "flight": {
+        "airline": "AI",
+        "number": "AI101",
+        "terminal": null,
+        "datetime": "2027-11-26T09:00:00+05:30"
+      },
+      "return_datetime": null,
+      "hours": null,
+      "locations_source": "mixed",
+      "route_matches_booking": true
+    },
+    "passengers": {
+      "lead": {
+        "name": "Jane Doe",
+        "email": "jane.doe@example.com",
+        "phone": "+442079460000"
+      },
+      "adults": 2,
+      "children": 0,
+      "infants": 0,
+      "total": 2
+    },
+    "vehicle": {
+      "category": "private",
+      "model": "Sedan Hyundai Xcent or Similar 2018",
+      "or_similar": true,
+      "max_passengers": 4,
+      "max_bags": 3,
+      "count": 1,
+      "image_url": "https://images.example.com/vehicles/sedan.png"
+    },
+    "service": {
+      "type": "private",
+      "duration_minutes": 25,
+      "meet_and_greet": true,
+      "free_waiting_minutes": 60,
+      "meeting_point": "Chhatrapati Shivaji Maharaj International Airport",
+      "pickup_instructions": "How to find your driver:\nAfter collecting your luggage, proceed to the arrivals hall, where your driver will be waiting INSIDE, holding a sign with your name on it. Please show your driver a copy of your booking voucher to confirm your identity.\n\nIf you have any difficulty locating your driver, please call the support hotline listed on your booking voucher. An English-speaking representative will be available to assist you. Please remember to include the international dialing code when calling from a mobile or landline phone.",
+      "child_seats": 0,
+      "booster_seats": 0,
+      "baby_seats": null,
+      "add_ons": [],
+      "pin_to_start_ride": null,
+      "package": {
+        "hours_included": null,
+        "km_included": null,
+        "days": null,
+        "code": null,
+        "label": null
+      },
+      "extra_charges": {
+        "extra_km_rate": null,
+        "extra_hour_rate": null,
+        "night_charge": null,
+        "driver_allowance": null
+      },
+      "driver": {
+        "name": null,
+        "phone": null,
+        "photo_url": null,
+        "vehicle_plate": null
+      },
+      "supplier_contact": {
+        "name": null,
+        "phone": null,
+        "email": null,
+        "support_phone": null
+      }
+    },
+    "price": {
+      "total": 17.12,
+      "currency": "USD",
+      "paid": null,
+      "vehicle": null,
+      "add_ons_total": null
+    },
+    "cancellation": {
+      "free_cancellation_until": "2027-11-25T22:30:00+05:30",
+      "free_cancellation_hours": 12.0,
+      "policy_text": null,
+      "rules": [],
+      "cancelled": true,
+      "cancelled_at": "2026-10-23T06:34:07+00:00",
+      "refund_amount": 17.12,
+      "refund_currency": "USD",
+      "refund_source": "supplier",
+      "cancelled_at_source": "supplier"
+    },
+    "supplier_voucher_url": "https://vouchers.example.com/v/0000example0000"
+  },
+  "voucher_data": {
+    "details_version": "4",
+    "booking": {
+      "tp_booking_ref": "ORDER-10001",
+      "provider": "provider_c",
+      "supplier_booking_id": "INT-0000002",
+      "supplier_confirmation_number": "INT-0000002",
+      "status": "cancelled",
+      "status_source": "supplier",
+      "supplier_status": "process_canceled",
+      "booked_at": "2026-10-23T06:34:03+00:00"
+    },
+    "trip": {
+      "transfer_type": "airport",
+      "direction": "arrival",
+      "pickup": {
+        "type": "airport",
+        "iata": "BOM",
+        "name": "Chhatrapati Shivaji Maharaj International Airport",
+        "terminal": null,
+        "address": null,
+        "lat": null,
+        "lng": null
+      },
+      "dropoff": {
+        "type": "address",
+        "iata": null,
+        "name": "The Taj Mahal Palace",
+        "terminal": null,
+        "address": "Apollo Bunder, Colaba, Mumbai 400001",
+        "lat": 18.9217,
+        "lng": 72.8332
+      },
+      "pickup_datetime": "2027-11-26T10:30:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "flight": {
+        "airline": "AI",
+        "number": "AI101",
+        "terminal": null,
+        "datetime": "2027-11-26T09:00:00+05:30"
+      },
+      "return_datetime": null,
+      "hours": null,
+      "locations_source": "mixed",
+      "route_matches_booking": true
+    },
+    "passengers": {
+      "lead": {
+        "name": "Jane Doe",
+        "email": "jane.doe@example.com",
+        "phone": "+442079460000"
+      },
+      "adults": 2,
+      "children": 0,
+      "infants": 0,
+      "total": 2
+    },
+    "vehicle": {
+      "category": "private",
+      "model": "Sedan Hyundai Xcent or Similar 2018",
+      "or_similar": true,
+      "max_passengers": 4,
+      "max_bags": 3,
+      "count": 1,
+      "image_url": "https://images.example.com/vehicles/sedan.png"
+    },
+    "service": {
+      "type": "private",
+      "duration_minutes": 25,
+      "meet_and_greet": true,
+      "free_waiting_minutes": 60,
+      "meeting_point": "Chhatrapati Shivaji Maharaj International Airport",
+      "pickup_instructions": "How to find your driver:\nAfter collecting your luggage, proceed to the arrivals hall, where your driver will be waiting INSIDE, holding a sign with your name on it. Please show your driver a copy of your booking voucher to confirm your identity.\n\nIf you have any difficulty locating your driver, please call the support hotline listed on your booking voucher. An English-speaking representative will be available to assist you. Please remember to include the international dialing code when calling from a mobile or landline phone.",
+      "child_seats": 0,
+      "booster_seats": 0,
+      "baby_seats": null,
+      "add_ons": [],
+      "pin_to_start_ride": null,
+      "package": {
+        "hours_included": null,
+        "km_included": null,
+        "days": null,
+        "code": null,
+        "label": null
+      },
+      "extra_charges": {
+        "extra_km_rate": null,
+        "extra_hour_rate": null,
+        "night_charge": null,
+        "driver_allowance": null
+      },
+      "driver": {
+        "name": null,
+        "phone": null,
+        "photo_url": null,
+        "vehicle_plate": null
+      },
+      "supplier_contact": {
+        "name": null,
+        "phone": null,
+        "email": null,
+        "support_phone": null
+      }
+    },
+    "price": {
+      "total": 17.12,
+      "currency": "USD",
+      "paid": null,
+      "vehicle": null,
+      "add_ons_total": null
+    },
+    "cancellation": {
+      "free_cancellation_until": "2027-11-25T22:30:00+05:30",
+      "free_cancellation_hours": 12.0,
+      "policy_text": null,
+      "rules": [],
+      "cancelled": true,
+      "cancelled_at": "2026-10-23T06:34:07+00:00",
+      "refund_amount": 17.12,
+      "refund_currency": "USD",
+      "refund_source": "supplier",
+      "cancelled_at_source": "supplier"
+    },
+    "supplier_voucher_url": "https://vouchers.example.com/v/0000example0000"
+  },
+  "error": null
+}

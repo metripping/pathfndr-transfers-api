@@ -1,0 +1,12 @@
+{
+  "_example": "Illustrative, based on a real test-environment response; identifiers and personal data replaced.",
+  "status": "cancelled",
+  "cancelled": true,
+  "refund_amount": 2509.96,
+  "currency": "INR",
+  "refund_source": "supplier",
+  "refund_estimated": false,
+  "cancelled_at": "2026-10-23T06:33:47+00:00",
+  "cancelled_at_source": "tp_cancel",
+  "error": null
+}

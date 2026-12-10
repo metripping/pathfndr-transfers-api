@@ -1,0 +1,16 @@
+{
+  "transfer_type": "airport",
+  "iata": "BOM",
+  "airport_name": "Chhatrapati Shivaji Maharaj International Airport",
+  "place": {
+    "lat": 18.9217,
+    "lng": 72.8332,
+    "name": "The Taj Mahal Palace",
+    "address": "Apollo Bunder, Colaba, Mumbai 400001"
+  },
+  "adults": 2,
+  "currency": "INR",
+  "source_type": "air",
+  "arrival_date": "2027-11-26",
+  "arrival_time": "10:30"
+}

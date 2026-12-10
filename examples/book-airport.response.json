@@ -1,0 +1,145 @@
+{
+  "_example": "Illustrative, based on a real test-environment response; identifiers and personal data replaced.",
+  "status": "completed",
+  "supplier_booking_id": "01aa00bb11cc22dd33ee44ff55667781",
+  "supplier_booking_ref": "PRV0000001",
+  "supplier_reference": {
+    "booking_id": "01aa00bb11cc22dd33ee44ff55667781",
+    "confirmation_number": "PRV0000001",
+    "provider": "provider_a",
+    "booking_status": "completed",
+    "booking_token": "bt1.gAAAAAB...opaque-booking-token...(about 1-2 kB; trimmed in this example)"
+  },
+  "total_price": 2509.96,
+  "currency": "INR",
+  "vehicle_price": 2509.96,
+  "add_ons_total": null,
+  "add_ons": [],
+  "price_changed": false,
+  "booking_details": {
+    "details_version": "4",
+    "booking": {
+      "tp_booking_ref": "ORDER-10001",
+      "provider": "provider_a",
+      "supplier_booking_id": "01aa00bb11cc22dd33ee44ff55667781",
+      "supplier_confirmation_number": "PRV0000001",
+      "status": "confirmed",
+      "status_source": "book_reference",
+      "supplier_status": null,
+      "booked_at": "2026-10-23T06:33:43+00:00"
+    },
+    "trip": {
+      "transfer_type": "airport",
+      "direction": "arrival",
+      "pickup": {
+        "type": "airport",
+        "iata": "BOM",
+        "name": "Chhatrapati Shivaji Maharaj International Airport",
+        "terminal": null,
+        "address": null,
+        "lat": null,
+        "lng": null
+      },
+      "dropoff": {
+        "type": "address",
+        "iata": null,
+        "name": "The Taj Mahal Palace",
+        "terminal": null,
+        "address": "Apollo Bunder, Colaba, Mumbai 400001",
+        "lat": 18.9217,
+        "lng": 72.8332
+      },
+      "pickup_datetime": "2027-11-26T10:30:00+05:30",
+      "timezone": "Asia/Kolkata",
+      "flight": {
+        "airline": "AI",
+        "number": "AI101",
+        "terminal": null,
+        "datetime": null
+      },
+      "return_datetime": null,
+      "hours": null,
+      "locations_source": "book_snapshot",
+      "route_matches_booking": null
+    },
+    "passengers": {
+      "lead": {
+        "name": "Jane Doe",
+        "email": "jane.doe@example.com",
+        "phone": "+442079460000"
+      },
+      "adults": 2,
+      "children": 0,
+      "infants": 0,
+      "total": 2
+    },
+    "vehicle": {
+      "category": "Sedan",
+      "model": "Corolla",
+      "or_similar": true,
+      "max_passengers": 3,
+      "max_bags": 3,
+      "count": null,
+      "image_url": "https://images.example.com/vehicles/sedan.png"
+    },
+    "service": {
+      "type": null,
+      "duration_minutes": 45,
+      "meet_and_greet": null,
+      "free_waiting_minutes": null,
+      "meeting_point": "Chhatrapati Shivaji Maharaj International Airport",
+      "pickup_instructions": null,
+      "child_seats": null,
+      "booster_seats": null,
+      "baby_seats": null,
+      "add_ons": [],
+      "pin_to_start_ride": null,
+      "package": {
+        "hours_included": null,
+        "km_included": null,
+        "days": null,
+        "code": null,
+        "label": null
+      },
+      "extra_charges": {
+        "extra_km_rate": null,
+        "extra_hour_rate": null,
+        "night_charge": null,
+        "driver_allowance": null
+      },
+      "driver": {
+        "name": null,
+        "phone": null,
+        "photo_url": null,
+        "vehicle_plate": null
+      },
+      "supplier_contact": {
+        "name": null,
+        "phone": null,
+        "email": null,
+        "support_phone": null
+      }
+    },
+    "price": {
+      "total": 2509.96,
+      "currency": "INR",
+      "paid": 2509.96,
+      "vehicle": null,
+      "add_ons_total": null
+    },
+    "cancellation": {
+      "free_cancellation_until": null,
+      "free_cancellation_hours": null,
+      "policy_text": "100% refund if cancelled at least 24h before pickup",
+      "rules": [],
+      "cancelled": false,
+      "cancelled_at": null,
+      "refund_amount": null,
+      "refund_currency": null,
+      "refund_source": null,
+      "cancelled_at_source": null
+    },
+    "supplier_voucher_url": null
+  },
+  "error": null
+}

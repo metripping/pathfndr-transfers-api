@@ -1,0 +1,14 @@
+{
+  "_example": "Illustrative, based on a real test-environment response; identifiers and personal data replaced.",
+  "available": true,
+  "price_changed": false,
+  "total_price": 188.54,
+  "currency": "USD",
+  "cancellation_policy": null,
+  "offer_token": "ot1.gAAAAAB...fresh-offer-token-from-recheck...(trimmed in this example)",
+  "vehicle_price": 188.54,
+  "add_ons_total": null,
+  "add_ons": [],
+  "mandatory_added": [],
+  "error": null
+}

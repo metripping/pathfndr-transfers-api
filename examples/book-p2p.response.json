@@ -1,0 +1,145 @@
+{
+  "_example": "Illustrative, based on a real test-environment response; identifiers and personal data replaced.",
+  "status": "completed",
+  "supplier_booking_id": "INT-0000001",
+  "supplier_booking_ref": "INT-0000001",
+  "supplier_reference": {
+    "booking_id": "INT-0000001",
+    "confirmation_number": "INT-0000001",
+    "provider": "provider_c",
+    "booking_status": "completed",
+    "booking_token": "bt1.gAAAAAB...opaque-booking-token...(about 1-2 kB; trimmed in this example)"
+  },
+  "total_price": 70.39,
+  "currency": "USD",
+  "vehicle_price": 70.39,
+  "add_ons_total": null,
+  "add_ons": [],
+  "price_changed": false,
+  "booking_details": {
+    "details_version": "4",
+    "booking": {
+      "tp_booking_ref": "ORDER-10001",
+      "provider": "provider_c",
+      "supplier_booking_id": "INT-0000001",
+      "supplier_confirmation_number": "INT-0000001",
+      "status": "confirmed",
+      "status_source": "book_reference",
+      "supplier_status": null,
+      "booked_at": "2026-10-23T06:35:31+00:00"
+    },
+    "trip": {
+      "transfer_type": "point_to_point",
+      "direction": "outbound",
+      "pickup": {
+        "type": "address",
+        "iata": null,
+        "name": "Dubai Marina",
+        "terminal": null,
+        "address": "Dubai Marina, Dubai",
+        "lat": 25.0805,
+        "lng": 55.1403
+      },
+      "dropoff": {
+        "type": "address",
+        "iata": null,
+        "name": null,
+        "terminal": null,
+        "address": "Corniche Road, Abu Dhabi",
+        "lat": 24.4539,
+        "lng": 54.3773
+      },
+      "pickup_datetime": "2027-11-25T10:00:00+04:00",
+      "timezone": "Asia/Dubai",
+      "flight": {
+        "airline": null,
+        "number": null,
+        "terminal": null,
+        "datetime": null
+      },
+      "return_datetime": null,
+      "hours": null,
+      "locations_source": "book_snapshot",
+      "route_matches_booking": null
+    },
+    "passengers": {
+      "lead": {
+        "name": "Jane Doe",
+        "email": "jane.doe@example.com",
+        "phone": "+442079460000"
+      },
+      "adults": 2,
+      "children": 0,
+      "infants": 0,
+      "total": 2
+    },
+    "vehicle": {
+      "category": "Sedan Chevrolet Malibu 2018",
+      "model": "Sedan Chevrolet Malibu 2018",
+      "or_similar": true,
+      "max_passengers": 4,
+      "max_bags": 3,
+      "count": null,
+      "image_url": "https://images.example.com/vehicles/sedan.png"
+    },
+    "service": {
+      "type": null,
+      "duration_minutes": 75,
+      "meet_and_greet": null,
+      "free_waiting_minutes": null,
+      "meeting_point": "Dubai Marina",
+      "pickup_instructions": null,
+      "child_seats": null,
+      "booster_seats": null,
+      "baby_seats": null,
+      "add_ons": [],
+      "pin_to_start_ride": null,
+      "package": {
+        "hours_included": null,
+        "km_included": null,
+        "days": null,
+        "code": null,
+        "label": null
+      },
+      "extra_charges": {
+        "extra_km_rate": null,
+        "extra_hour_rate": null,
+        "night_charge": null,
+        "driver_allowance": null
+      },
+      "driver": {
+        "name": null,
+        "phone": null,
+        "photo_url": null,
+        "vehicle_plate": null
+      },
+      "supplier_contact": {
+        "name": null,
+        "phone": null,
+        "email": null,
+        "support_phone": null
+      }
+    },
+    "price": {
+      "total": 70.39,
+      "currency": "USD",
+      "paid": null,
+      "vehicle": null,
+      "add_ons_total": null
+    },
+    "cancellation": {
+      "free_cancellation_until": null,
+      "free_cancellation_hours": 0.0,
+      "policy_text": null,
+      "rules": [],
+      "cancelled": false,
+      "cancelled_at": null,
+      "refund_amount": null,
+      "refund_currency": null,
+      "refund_source": null,
+      "cancelled_at_source": null
+    },
+    "supplier_voucher_url": "https://vouchers.example.com/v/0000example0000"
+  },
+  "error": null
+}

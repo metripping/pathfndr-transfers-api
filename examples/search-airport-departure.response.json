@@ -1,0 +1,153 @@
+{
+  "_example": "Illustrative, based on real test-environment responses. offers[] trimmed to one offer per provider and leg (the real response had 39); offer_token trimmed. All prices are in the requested currency (INR); converted amounts are illustrative.",
+  "request_id": "8f6e8857-b25a-5ecc-83b4-4c41115ee1aa",
+  "transfer_type": "airport",
+  "offers": [
+    {
+      "provider": "provider_d",
+      "transfer_type": "airport",
+      "direction": "departure",
+      "offer_id": "1b991a806a1c4703",
+      "rate_key": "7",
+      "offer_token": "ot1.gAAAAAB...opaque-offer-token...(about 1 kB; trimmed in this example)",
+      "price": {
+        "total": 1058.0,
+        "currency": "INR",
+        "taxes_included": true
+      },
+      "vehicle": {
+        "category": "AC SUV Large",
+        "model": "Ertiga or similar",
+        "image_url": "https://images.example.com/vehicles/ac-suv-large.png",
+        "max_passengers": 6,
+        "max_bags": 2
+      },
+      "duration_minutes": null,
+      "distance_meters": null,
+      "cancellation_summary": null,
+      "flight_info_required": false,
+      "leg": null,
+      "pickup_datetime": null,
+      "pricing_model": "fixed_route",
+      "package": null,
+      "extra_charges": null,
+      "inclusions": null,
+      "cancellation": null,
+      "included_waiting_minutes": null
+    },
+    {
+      "provider": "provider_c",
+      "transfer_type": "airport",
+      "direction": "departure",
+      "offer_id": "f63e512b6b082487",
+      "rate_key": "F6879023",
+      "offer_token": "ot1.gAAAAAB...opaque-offer-token...(about 1 kB; trimmed in this example)",
+      "price": {
+        "total": 1462.33,
+        "currency": "INR",
+        "taxes_included": true
+      },
+      "vehicle": {
+        "category": "Sedan Hyundai Xcent or Similar 2018",
+        "model": "Sedan Hyundai Xcent or Similar 2018",
+        "image_url": "https://images.example.com/vehicles/sedan-hyundai-xcent-or-similar-2018.png",
+        "max_passengers": 4,
+        "max_bags": 3
+      },
+      "duration_minutes": 25,
+      "distance_meters": null,
+      "cancellation_summary": null,
+      "flight_info_required": false,
+      "leg": null,
+      "pickup_datetime": null,
+      "pricing_model": "fixed_route",
+      "package": null,
+      "extra_charges": null,
+      "inclusions": null,
+      "cancellation": null,
+      "included_waiting_minutes": null
+    },
+    {
+      "provider": "provider_a",
+      "transfer_type": "airport",
+      "direction": "departure",
+      "offer_id": "bab783b92153cac8",
+      "rate_key": "a90e73d54f9d804b2038c637ceb6f193",
+      "offer_token": "ot1.gAAAAAB...opaque-offer-token...(about 1 kB; trimmed in this example)",
+      "price": {
+        "total": 2414.84,
+        "currency": "INR",
+        "taxes_included": true
+      },
+      "vehicle": {
+        "category": "Sedan",
+        "model": "Corolla",
+        "image_url": "https://images.example.com/vehicles/sedan.png",
+        "max_passengers": 3,
+        "max_bags": 3
+      },
+      "duration_minutes": 45,
+      "distance_meters": null,
+      "cancellation_summary": "100% refund if cancelled at least 24h before pickup",
+      "flight_info_required": true,
+      "leg": null,
+      "pickup_datetime": null,
+      "pricing_model": "fixed_route",
+      "package": null,
+      "extra_charges": null,
+      "inclusions": null,
+      "cancellation": null,
+      "included_waiting_minutes": null
+    },
+    {
+      "provider": "provider_b",
+      "transfer_type": "airport",
+      "direction": "departure",
+      "offer_id": "a1e1889785353ddf",
+      "rate_key": "1902",
+      "offer_token": "ot1.gAAAAAB...opaque-offer-token...(about 1 kB; trimmed in this example)",
+      "price": {
+        "total": 15782.44,
+        "currency": "INR",
+        "taxes_included": true
+      },
+      "vehicle": {
+        "category": "economy",
+        "model": "Toyota Prius",
+        "image_url": "https://images.example.com/vehicles/economy.png",
+        "max_passengers": 4,
+        "max_bags": 3
+      },
+      "duration_minutes": null,
+      "distance_meters": null,
+      "cancellation_summary": null,
+      "flight_info_required": false,
+      "leg": null,
+      "pickup_datetime": null,
+      "pricing_model": "fixed_route",
+      "package": null,
+      "extra_charges": null,
+      "inclusions": null,
+      "cancellation": null,
+      "included_waiting_minutes": null
+    }
+  ],
+  "errors": [],
+  "meta": {
+    "providers": [
+      "provider_a",
+      "provider_b",
+      "provider_c",
+      "provider_d"
+    ],
+    "directions": [
+      "departure"
+    ],
+    "skipped_providers": {},
+    "offer_count": 39,
+    "sort": "price_asc",
+    "currencies": [
+      "INR"
+    ]
+  }
+}
