@@ -44,9 +44,7 @@ info:
     your own (8–128 characters `A–Z a–z 0–9 . _ : -`).
 
 
-    **Limits:** 600 requests per minute per API key (bursts up to 100; `429 rate_limited` with `Retry-After`); request
-
-    bodies up to 256 KB (`413 payload_too_large`).
+    **Limits:** sandbox keys (`tp_test_`) 60 requests per minute (bursts up to 10); live keys (`tp_live_`) 600 per minute (bursts up to 100). Above the limit: `429 rate_limited` with `Retry-After`. Request bodies up to 256 KB (`413 payload_too_large`).
 
 
     **Currencies:** every price is returned in the `currency` requested in the search, for every provider and every
@@ -72,7 +70,7 @@ info:
     '
   contact:
     name: Pathfndr partner support
-    email: success@pathfndr.io
+    email: sales@pathfndr.io
 servers:
 - url: https://transfers-sandbox.pathfndr.io
   description: Sandbox (test keys tp_test_..., test bookings)

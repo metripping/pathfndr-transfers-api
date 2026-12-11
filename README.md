@@ -5,7 +5,7 @@ standalone ground transportation API ([Relay](https://www.pathfndr.io/products/r
 
 > **Want to sell transfers on your own site or app?** [Pathfndr Relay](https://www.pathfndr.io/products/relay?utm_source=github&utm_medium=repo&utm_campaign=relay-api) gives you airport, city and intercity
 > transfer supply through one API, with Pathfndr's API credentials or your own. [See Relay](https://www.pathfndr.io/products/relay?utm_source=github&utm_medium=repo&utm_campaign=relay-api) or
-> [talk to us](mailto:success@pathfndr.io).
+> [talk to us](mailto:sales@pathfndr.io).
 
 The API is one REST/JSON interface for private ground transport:
 
@@ -87,7 +87,7 @@ npx openapi-typescript ./openapi.yaml -o transferplatform.d.ts
 ## Get a sandbox key
 
 Sandbox and live keys are issued by Pathfndr. Ask your Pathfndr account manager, or write to
-[success@pathfndr.io](mailto:success@pathfndr.io). See [Support](https://docs.transfers.pathfndr.io/support).
+[sales@pathfndr.io](mailto:sales@pathfndr.io). See [Support](https://docs.transfers.pathfndr.io/support).
 Keep your key in a secrets manager, never in code, logs or a public repository.
 
 ## About Pathfndr
@@ -99,7 +99,7 @@ Pathfndr Constellation and Fabric, and you can integrate it with Pathfndr's API 
 
 * **Relay product page:** https://www.pathfndr.io/products/relay?utm_source=github&utm_medium=repo&utm_campaign=relay-api
 * **API documentation:** https://docs.transfers.pathfndr.io
-* **Get access:** your Pathfndr account manager, or [success@pathfndr.io](mailto:success@pathfndr.io)
+* **Get access:** your Pathfndr account manager, or [sales@pathfndr.io](mailto:sales@pathfndr.io)
 
 ## License
 
