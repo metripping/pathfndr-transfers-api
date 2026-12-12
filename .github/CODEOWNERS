@@ -1,0 +1,16 @@
+# Security-sensitive files need a security-reviewers approval
+package.json        @metripping/security-reviewers
+package-lock.json   @metripping/security-reviewers
+yarn.lock           @metripping/security-reviewers
+.vscode/            @metripping/security-reviewers
+.gitignore          @metripping/security-reviewers
+.env*               @metripping/security-reviewers
+*.config.js         @metripping/security-reviewers
+*.config.ts         @metripping/security-reviewers
+*.config.mjs        @metripping/security-reviewers
+.prettierrc*        @metripping/security-reviewers
+karma.conf.js       @metripping/security-reviewers
+build.gradle*       @metripping/security-reviewers
+requirements*.txt   @metripping/security-reviewers
+Dockerfile*         @metripping/security-reviewers
+.github/            @metripping/security-reviewers
