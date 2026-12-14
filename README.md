@@ -1,5 +1,9 @@
 # TransferPlatform API (Relay by Pathfndr)
 
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://www.postman.com/pathfndr/pathfndr-relay-api)
+
+Try every endpoint in our public Postman workspace. Get a sandbox key by emailing sales@pathfndr.io
+
 OpenAPI specification, Postman collection and quickstart samples for the **TransferPlatform API**, Pathfndr's
 standalone ground transportation API ([Relay](https://www.pathfndr.io/products/relay?utm_source=github&utm_medium=repo&utm_campaign=relay-api)).
 
@@ -40,6 +44,7 @@ Authentication: send your API key in the `X-API-Key` header on every request exc
 |---|---|---|
 | Base URL | `https://transfers-sandbox.pathfndr.io` | `https://transfers.pathfndr.io` |
 | API key prefix | `tp_test_` | `tp_live_` |
+| Rate limit | 60 requests/min per API key (burst 10) | 600 requests/min per API key (burst 100) |
 | Bookings | Test bookings only: no real ride, nothing is charged | Real, chargeable bookings |
 
 A key only works in its own environment. **Always cancel the test bookings you create in the sandbox.**
